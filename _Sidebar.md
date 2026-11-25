@@ -1,19 +1,16 @@
-### 📖 Documentation Wiki
+### Coding Task Factory Wiki
 
-- **[🏠 Home](Home)**
-- **[⚙️ Track 1 Pipeline](Track-1-TaskForge-Pipeline)**
-  - Foundation Repository
-  - 5 Synthesized Tasks
-  - Validation Matrix
-  - Mutation Testing
-- **[🛡️ Zero-Trust Security](Zero-Trust-Security-Architecture)**
-  - PBKDF2 Key Derivation
-  - JWT Claims & Expiration
-  - Brute-Force Defense
-- **[⚡ Quick Start & Verification](Quick-Start-and-Verification-Guide)**
-  - 1-Click Walkthrough Demo
-  - Harbor 0.25 Linter
-  - Application Setup
+- [Home Overview](Home)
+- [System Architecture & ER Schema](Architecture)
+- [Challenge Bank & Execution Sandbox](Challenge-Bank-and-Execution)
+- [Zero-Trust Security, PDF & Social Credentials](Security-and-Credentials)
+- [Track 1 TaskForge Harbor Pipeline](TaskForge-Pipeline)
 
 ---
-🔗 **[Main Repository](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform)**
+
+### Repository Links
+
+- [Project README](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/blob/main/README.md)
+- [Technical Explanation](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/docs/TECHNICAL_EXPLANATION.md)
+- [Walkthrough Demo Script](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/docs/WALKTHROUGH_DEMO.md)
+- [Backend Test Suite](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/tests/test_api.py)

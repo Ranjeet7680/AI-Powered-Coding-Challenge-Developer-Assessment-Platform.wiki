@@ -5,6 +5,7 @@
 - [Process Flow & Use-Case Diagrams](Process-Flow-and-Use-Case)
 - [System Architecture & ER Schema](Architecture)
 - [Challenge Bank & Execution Sandbox](Challenge-Bank-and-Execution)
+- [ML & DL LMS + AI Proctoring (3 Big Diagrams)](ML-Course-and-AI-Proctoring)
 - [Zero-Trust Security, PDF & Social Credentials](Security-and-Credentials)
 - [Track 1 TaskForge Harbor Pipeline](TaskForge-Pipeline)
 

@@ -12,6 +12,8 @@ Welcome to the technical wiki for the **AI-Powered Coding Challenge & Developer 
 
 | Wiki Page | Focus Area | Diagrams Included |
 | :--- | :--- | :--- |
+| [**Proposed Solution Architecture & Wireframes**](Proposed-Solution-Architecture-and-Wireframes) | Lightweight CLI + Web Dashboard wireframes (trigger pipeline, inspect packages, view reports) & full solution architecture | Solution Architecture (`SVG` + `flowchart TB`) + CLI & Dashboard Wireframes (`SVG` + ASCII) |
+| [**Process Flow, Use-Case & Architecture**](Process-Flow-and-Use-Case) | Repo specs/image params -> task packages + reference tests -> target AI models -> validated outputs | Process Flow (`flowchart TD`) + UML Use-Case (`flowchart LR`) + Architecture (`flowchart TB`) |
 | [**System Architecture & ER Schema**](Architecture) | Full-stack topology, lazy UI chunks, FastAPI routers, SQLite migrations & models | High-Level Component Graph (`flowchart TB`) + Database Schema (`erDiagram`) |
 | [**Challenge Bank & Execution Sandbox**](Challenge-Bank-and-Execution) | 368+ curated challenges across 10 domains, Python/JS/TS/C++ runner, Gemini Copilot | Multi-Lang Runner Pipeline (`flowchart TD`) + AI Synthesis Flow |
 | [**Zero-Trust Security, PDF & Social Credentials**](Security-and-Credentials) | PBKDF2-HMAC-SHA256, HS256 JWT, ReportLab vector PDFs, public `/verify/:id`, LinkedIn/IG/FB/WA cards | Auth Sequence Diagram + Certificate Issuance & Verification Sequence |
@@ -45,8 +47,8 @@ flowchart LR
 These documentation pages live cleanly inside `wiki/` for version-controlled PR review alongside code. If you also publish to GitHub's companion `.wiki.git` remote, mirror them directly with:
 
 ```bash
-git clone https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform.wiki.git ../ctf-wiki
-cp wiki/*.md ../ctf-wiki/
-cp -r docs ../ctf-wiki/
-cd ../ctf-wiki && git add . && git commit -m "Sync enriched wiki diagrams and architecture docs" && git push
+git clone https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform.wiki.git https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/ctf-wiki
+cp wiki/*.md https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/ctf-wiki/
+cp -r docs https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/ctf-wiki/
+cd https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/ctf-wiki && git add . && git commit -m "Sync enriched wiki diagrams and architecture docs" && git push
 ```

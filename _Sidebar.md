@@ -16,4 +16,4 @@
 - [Project README](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/README.md)
 - [Technical Explanation](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/docs/TECHNICAL_EXPLANATION.md)
 - [Walkthrough Demo Script](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/docs/WALKTHROUGH_DEMO.md)
-- [Backend Test Suite](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/tests/test_api.py)
+- [Backend Test Suite](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/tests)

@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/main/docs/assets/wiki-header.svg" alt="Coding Task Factory Security and Credentials Wiki" width="100%" />
+  <img src="../docs/assets/wiki-header.svg" alt="Coding Task Factory Security and Credentials Wiki" width="100%" />
 </div>
 
 # Zero-Trust Security, ReportLab PDF & Social Credentials
 
-[← Back to Wiki Home](Home)
+[← Back to Wiki Home](Home.md)
 
 ---
 
 ## Zero-Trust Authentication & Account Shield Sequence
 
-Authentication logic in [`backend/app/routers/auth.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/routers/auth.py) enforces strict password strength, per-user salted PBKDF2 derivation, constant-time signature comparison, failed-attempt rate lockouts, and masked API key serialization in [`backend/app/routers/user.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/routers/user.py).
+Authentication logic in [`backend/app/routers/auth.py`](../backend/app/routers/auth.py) enforces strict password strength, per-user salted PBKDF2 derivation, constant-time signature comparison, failed-attempt rate lockouts, and masked API key serialization in [`backend/app/routers/user.py`](../backend/app/routers/user.py).
 
 ```mermaid
 sequenceDiagram
@@ -43,7 +43,7 @@ sequenceDiagram
 
 ## Certificate Lifecycle: ReportLab PDF, Public Verification & Social Studio
 
-Credentials follow a deterministic cryptographic pipeline across [`backend/app/routers/assessments.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/routers/assessments.py), [`backend/app/routers/analytics.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/routers/analytics.py), [`backend/app/services/pdf_certificate.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/services/pdf_certificate.py), and [`frontend/src/utils/certificateShare.ts`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/frontend/src/utils/certificateShare.ts).
+Credentials follow a deterministic cryptographic pipeline across [`backend/app/routers/assessments.py`](../backend/app/routers/assessments.py), [`backend/app/routers/analytics.py`](../backend/app/routers/analytics.py), [`backend/app/services/pdf_certificate.py`](../backend/app/services/pdf_certificate.py), and [`frontend/src/utils/certificateShare.ts`](../frontend/src/utils/certificateShare.ts).
 
 ```mermaid
 sequenceDiagram

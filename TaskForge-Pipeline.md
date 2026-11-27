@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/main/docs/assets/wiki-header.svg" alt="Track 1 TaskForge Harbor Pipeline Wiki" width="100%" />
+  <img src="../docs/assets/wiki-header.svg" alt="Track 1 TaskForge Harbor Pipeline Wiki" width="100%" />
 </div>
 
 # Track 1: TaskForge Automated Harbor 0.25 Pipeline
 
-[← Back to Wiki Home](Home)
+[← Back to Wiki Home](Home.md)
 
 ---
 
 ## Pipeline Architecture (`TaskForge`)
 
-Built inside [`pipeline/`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/pipeline/) to generate clean, zero-leakage SWE-bench feature tasks targeting **`pallets/click` v8.1.8** at base commit `934813e4d421071a1b3db3973c02fe2721359a6e`.
+Built inside [`pipeline/`](../pipeline/) to generate clean, zero-leakage SWE-bench feature tasks targeting **`pallets/click` v8.1.8** at base commit `934813e4d421071a1b3db3973c02fe2721359a6e`.
 
 ```mermaid
 flowchart LR
@@ -29,7 +29,7 @@ flowchart LR
 
 ## Synthesized Feature Packages & Verification Scorecard
 
-All evidence artifacts live in [`validation_evidence/`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/validation_evidence/):
+All evidence artifacts live in [`validation_evidence/`](../validation_evidence/):
 
 | Package ID | Subsystem Modified | Baseline (`nop`) | Oracle (`oracle`) | Mutation Kill Rate | Harbor Lint |
 | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -43,7 +43,7 @@ All evidence artifacts live in [`validation_evidence/`](https://github.com/Ranje
 
 ## Harbor 0.25 Mutation Testing & Zero-Leakage Validation Matrix
 
-Details the automated integrity gates executed by [`validate_tasks.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/validate_tasks.py) and [`run_mutation_testing.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/run_mutation_testing.py) to ensure zero pre-patch solution leakage, deterministic oracle passes, and 100% mutant kill rates.
+Details the automated integrity gates executed by [`validate_tasks.py`](../validate_tasks.py) and [`run_mutation_testing.py`](../run_mutation_testing.py) to ensure zero pre-patch solution leakage, deterministic oracle passes, and 100% mutant kill rates.
 
 ```mermaid
 flowchart TD
@@ -61,4 +61,4 @@ flowchart TD
   KillCheck -->|"Surviving Mutant"| Strengthen["Tighten Reference Tests &amp; Re-run"] --> Mutants
 ```
 
-For full architectural rationale and Harbor schema guarantees, see [`docs/TECHNICAL_EXPLANATION.md`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/docs/TECHNICAL_EXPLANATION.md) and [`docs/WALKTHROUGH_DEMO.md`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/docs/WALKTHROUGH_DEMO.md).
+For full architectural rationale and Harbor schema guarantees, see [`docs/TECHNICAL_EXPLANATION.md`](../docs/TECHNICAL_EXPLANATION.md) and [`docs/WALKTHROUGH_DEMO.md`](../docs/WALKTHROUGH_DEMO.md).

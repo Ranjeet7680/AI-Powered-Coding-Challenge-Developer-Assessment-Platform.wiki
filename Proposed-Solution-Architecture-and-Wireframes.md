@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/main/docs/assets/wiki-header.svg" alt="Proposed Solution Architecture and Wireframes Banner" width="100%" />
+  <img src="../docs/assets/wiki-header.svg" alt="Proposed Solution Architecture and Wireframes Banner" width="100%" />
 </div>
 
 # Proposed Solution Architecture & CLI / Web Dashboard Wireframes
 
-[← Back to Wiki Home](Home) · [Process Flow & Use-Case Diagrams →](Process-Flow-and-Use-Case)
+[← Back to Wiki Home](Home.md) · [Process Flow & Use-Case Diagrams →](Process-Flow-and-Use-Case.md)
 
 ---
 
@@ -13,7 +13,7 @@
 The proposed platform pairs a **dual control surface** (**Lightweight CLI** + **Web Dashboard UI**) with an **API Control Plane**, an **Autonomous TaskForge Package Generator**, an **Isolated Multi-Runtime Execution Sandbox** (Python 3.11, Node JS/TS, C++20 with `open-source-parsers/jsoncpp`, and container targets), and a **Validation & Reporting Engine**.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/main/docs/assets/proposed-solution-architecture.svg" alt="Architecture Diagram of the Proposed Solution" width="100%" />
+  <img src="../docs/assets/proposed-solution-architecture.svg" alt="Architecture Diagram of the Proposed Solution" width="100%" />
 </div>
 
 ### Mermaid Interactive System Architecture
@@ -51,11 +51,11 @@ flowchart TB
 
 | Layer | Responsibility | Concrete Repository Implementation |
 | :--- | :--- | :--- |
-| **Lightweight CLI** | Trigger generation pipelines, inspect task folders, and run validation/mutation reports from terminal or CI | [`run_factory.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/run_factory.py), [`validate_tasks.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/validate_tasks.py), [`run_mutation_testing.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/run_mutation_testing.py), [`demo_walkthrough.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/demo_walkthrough.py) |
-| **Web Dashboard UI** | Interactive browser workspace for launching tasks, inspecting problem/starter harnesses, running code, and viewing reports & credentials | [`frontend/src/pages/`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/frontend/src/pages/), [`WikiPage.tsx`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/frontend/src/pages/WikiPage.tsx) |
-| **API & Orchestration** | Request validation, JWT auth, problem catalog pagination, AI synthesis fallback, and Harbor orchestration | [`backend/app/main.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/main.py), [`pipeline/orchestrator.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/pipeline/orchestrator.py) |
-| **Sandbox Runtime** | Isolated container/subprocess execution across Python 3.11, JavaScript, TypeScript, and C++20 (`open-source-parsers/jsoncpp`) | [`backend/app/services/code_runner.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/services/code_runner.py), [`Dockerfile`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/Dockerfile) |
-| **Evaluation & Reports** | Automated `nop` baseline checks, oracle grading, mutant kills, evidence JSONs, and verifiable landscape PDFs | [`pipeline/validator.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/pipeline/validator.py), [`backend/app/services/pdf_certificate.py`](https://github.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/tree/main/backend/app/services/pdf_certificate.py) |
+| **Lightweight CLI** | Trigger generation pipelines, inspect task folders, and run validation/mutation reports from terminal or CI | [`run_factory.py`](../run_factory.py), [`validate_tasks.py`](../validate_tasks.py), [`run_mutation_testing.py`](../run_mutation_testing.py), [`demo_walkthrough.py`](../demo_walkthrough.py) |
+| **Web Dashboard UI** | Interactive browser workspace for launching tasks, inspecting problem/starter harnesses, running code, and viewing reports & credentials | [`frontend/src/pages/`](../frontend/src/pages/), [`WikiPage.tsx`](../frontend/src/pages/WikiPage.tsx) |
+| **API & Orchestration** | Request validation, JWT auth, problem catalog pagination, AI synthesis fallback, and Harbor orchestration | [`backend/app/main.py`](../backend/app/main.py), [`pipeline/orchestrator.py`](../pipeline/orchestrator.py) |
+| **Sandbox Runtime** | Isolated container/subprocess execution across Python 3.11, JavaScript, TypeScript, and C++20 (`open-source-parsers/jsoncpp`) | [`backend/app/services/code_runner.py`](../backend/app/services/code_runner.py), [`Dockerfile`](../Dockerfile) |
+| **Evaluation & Reports** | Automated `nop` baseline checks, oracle grading, mutant kills, evidence JSONs, and verifiable landscape PDFs | [`pipeline/validator.py`](../pipeline/validator.py), [`backend/app/services/pdf_certificate.py`](../backend/app/services/pdf_certificate.py) |
 
 ---
 
@@ -67,7 +67,7 @@ A **lightweight command-line interface** and an **interactive Web Dashboard** ex
 3. **Viewing evaluation reports** (Baseline `0.0`, Target AI Model pass rates, Oracle `1.0`, Mutation Kill `100%`, and detailed execution logs).
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/main/docs/assets/wireframe-cli-dashboard.svg" alt="CLI and Web Dashboard Wireframe Mockup" width="100%" />
+  <img src="../docs/assets/wireframe-cli-dashboard.svg" alt="CLI and Web Dashboard Wireframe Mockup" width="100%" />
 </div>
 
 ### A. Lightweight Command-Line Interface (CLI) Wireframe

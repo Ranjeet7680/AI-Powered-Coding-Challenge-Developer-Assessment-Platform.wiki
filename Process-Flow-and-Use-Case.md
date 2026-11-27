@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ranjeet7680/AI-Powered-Coding-Challenge-Developer-Assessment-Platform/main/docs/assets/wiki-header.svg" alt="Coding Task Factory Pipeline Diagrams Banner" width="100%" />
+  <img src="../docs/assets/wiki-header.svg" alt="Coding Task Factory Pipeline Diagrams Banner" width="100%" />
 </div>
 
 # Pipeline Process Flow, Use-Case & Architecture Diagrams
 
-[← Back to Wiki Home](Home)
+[← Back to Wiki Home](Home.md)
 
 ---
 

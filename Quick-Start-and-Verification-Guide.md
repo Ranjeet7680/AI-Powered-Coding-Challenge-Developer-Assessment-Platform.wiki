@@ -1,6 +1,6 @@
 # Quick Start & Verification Guide ⚡
 
-This guide walks through reproducing the **TaskForge Track 1 Benchmark Suite** and running the **Coding Task Factory SaaS Application**.
+This guide walks through reproducing the **TaskForge Track 1 Benchmark Suite** and running the **CodeFab SaaS Application**.
 
 ---
 
